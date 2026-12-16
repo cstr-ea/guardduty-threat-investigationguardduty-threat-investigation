@@ -1,0 +1,34 @@
+# Relatório de Investigação de Segurança
+
+**Identificação do incidente**
+- ID do caso:
+- Data da análise:
+- Analista responsável:
+- Serviço AWS envolvido:
+
+**Descrição do alerta**
+- Tipo do achado:
+- Severidade:
+- Recurso afetado:
+- Data e horário:
+
+**Investigação**
+- Atividade identificada:
+- Evidências coletadas:
+- Fontes consultadas:
+- Hipóteses levantadas:
+
+**Avaliação**
+- Possível impacto:
+- Risco identificado:
+- Atividade confirmada ou inconclusiva:
+
+**Ações recomendadas**
+- Medidas de contenção:
+- Medidas corretivas:
+- Recomendações preventivas:
+
+**Conclusão**
+- Resultado da investigação:
+- Pendências:
+- Próximos passos:
