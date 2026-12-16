@@ -1,0 +1,16 @@
+## Checklist de Investigação SOC
+
+- [ ] Identificar o tipo e a severidade do achado.
+- [ ] Identificar o recurso AWS afetado.
+- [ ] Verificar data e horário da atividade.
+- [ ] Analisar o endereço IP de origem, quando disponível.
+- [ ] Consultar outros achados relacionados no GuardDuty.
+- [ ] Verificar eventos relevantes no CloudTrail.
+- [ ] Analisar tráfego nos VPC Flow Logs.
+- [ ] Verificar logs de autenticação do sistema operacional.
+- [ ] Identificar possíveis acessos bem-sucedidos.
+- [ ] Avaliar o impacto para o ambiente.
+- [ ] Definir medidas de contenção.
+- [ ] Documentar evidências e conclusão.
+
+**Importante:** Uma etapa só deve ser marcada como concluída após a verificação da evidência correspondente.
